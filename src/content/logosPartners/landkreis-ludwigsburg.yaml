@@ -1,5 +1,7 @@
-showInMenu: true
-position: 2
+position: 1
 imageAlt: Landkreis Ludwigsburg
 image: ../../content/logosPartners/landkreis-ludwigsburg/image.png
 href: https://www.landkreis-ludwigsburg.de/
+name: 'Landkreis Ludwigsburg'
+role: 'Baulastträger'
+description: 'Abschnitte 2.1–2.2 (Remseck)'

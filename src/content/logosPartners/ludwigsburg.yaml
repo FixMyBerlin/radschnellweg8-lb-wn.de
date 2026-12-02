@@ -1,5 +1,7 @@
-showInMenu: true
 position: 3
-imageAlt: Ludwigsburg
+imageAlt: 'Stadt Ludwigsburg'
 image: ../../content/logosPartners/ludwigsburg/image.png
 href: https://www.ludwigsburg.de/
+name: 'Stadt Ludwigsburg'
+role: 'Baulastträger'
+description: 'Abschnitte 1.1–1.8'

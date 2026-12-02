@@ -10,7 +10,9 @@ import { markdownProseClasses } from '@shared/text/proseClasses'
 import { getCollection, getEntry, render, type InferEntrySchema } from 'astro:content'
 
 const page = await getEntry('faqspage', 'index')
-if (page === undefined) return Astro.redirect('/404')
+if (page === undefined) return Astro.redirect('/')
+
+if (page.data.active === false) return Astro.redirect('/')
 
 const { Content } = await render(page)
 const { title, subtitle } = page.data

@@ -1,5 +1,7 @@
-showInMenu: true
-position: 4
-imageAlt: Remseck
+position: 5
+imageAlt: 'Stadt Remseck am Neckar'
 image: ../../content/logosPartners/remseck/image.png
 href: https://www.stadt-remseck.de/
+name: 'Stadt Remseck am Neckar'
+role: 'Beteiligt'
+description: 'Baulast beim Landkreis Ludwigsburg'

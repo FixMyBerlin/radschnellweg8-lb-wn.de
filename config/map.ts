@@ -9,3 +9,5 @@ export const MAP_CONFIG = {
   // https://maplibre.org/maplibre-gl-js/docs/API/classes/Map/#setmaxzoom
   MAXZOOM: 21,
 }
+
+export const SELECTED_LINE_COLOR = '#2C62A9'

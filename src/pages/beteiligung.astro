@@ -9,17 +9,18 @@ import SectionFaqs from '@shared/sections/SectionFaqs.astro'
 import { getEntry, render } from 'astro:content'
 
 const page = await getEntry('surveyresultspage', 'index')
-if (page === undefined) return Astro.redirect('/404')
+if (page === undefined) return Astro.redirect('/')
 
 const { Content } = await render(page)
 const { title, active, subtitle } = page.data
+if (active === false) return Astro.redirect('/')
 
 const pageBodyBelowCharts = await getEntry('surveyresultspage', 'bodybelowcharts')
-if (pageBodyBelowCharts === undefined) return Astro.redirect('/404')
+if (pageBodyBelowCharts === undefined) return Astro.redirect('/')
 const { Content: ContentBelowCharts } = await render(pageBodyBelowCharts)
 
 const surveyresults = await getEntry('surveyresults', 'index')
-if (surveyresults === undefined) return Astro.redirect('/404')
+if (surveyresults === undefined) return Astro.redirect('/')
 ---
 
 <Layout title={title} noindex={!active}>

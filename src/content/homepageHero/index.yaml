@@ -1,10 +1,8 @@
-participation:
-  discriminant: false
-title1: Der RS 8
-title2: Ein neuer Radschnellweg
-waypoints:
-  - Ludwigsburg
-  - Waiblingen
+showLogo: true
+title1: Der RS 8 ein neuer Radschnellweg zwischen Ludwigsburg und Waiblingen
+title2: >-
+  Rund 15 Kilometer über Remseck am Neckar: direkt, schnell und sicher für den
+  Alltag mit dem Rad.
 image: ../../content/homepageHero/image.jpg
 imageCopyright: >-
   Beispieldarstellung eines Radschnellwegs © Ministerium für Verkehr

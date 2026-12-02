@@ -1,5 +1,22 @@
 @import 'tailwindcss';
+@import '../shared/onepager/theme.css';
 
 @theme {
   --font-sans: 'Red Hat Display Variable', sans-serif;
+
+  /* One-pager colors */
+  --color-accent: #e5007d;
+  /* Light accent for the subpage header */
+  --color-accent-light: #f9a8d4;
+  /* Main button, e.g. "Karte ansehen" in the hero */
+  --color-button: #e5007d;
+  --color-on-button: #ffffff;
+  /* Layer over the hero image; Figma #00000033 with #2C62A91A on top, combined */
+  --color-hero-overlay: rgb(16 35 60 / 0.28);
+  /* Text links, e.g. "Mehr erfahren" and "Weiterlesen" */
+  --color-link: #2c62a9;
+  --color-link-hover: #1b3f70;
+  --color-card: #f6f6f6;
+  --color-tint: #e6edf6;
+  --color-ink: #111827;
 }

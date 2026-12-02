@@ -1,5 +1,7 @@
-showInMenu: true
-position: 5
+position: 4
 imageAlt: Stadt Waiblingen
 image: ../../content/logosPartners/stadt-waiblingen/image.png
 href: https://www.waiblingen.de/
+name: 'Stadt Waiblingen'
+role: 'Baulastträger'
+description: 'Abschnitte 4.1–4.2'

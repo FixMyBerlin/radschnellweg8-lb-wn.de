@@ -9,7 +9,7 @@ type Page = {
   props: CollectionEntry<'routesegments'>
 }
 const page = await getEntry('routepage', 'index')
-if (!page?.data.subPagesActive) return Astro.redirect('/404')
+if (!page?.data.subPagesActive) return Astro.redirect('/')
 
 export async function getStaticPaths() {
   const segments = await getCollection('routesegments')
