@@ -9,6 +9,7 @@ import matomo from 'astro-matomo'
 import { defineConfig, envField } from 'astro/config'
 import rehypeExternalLinks from 'rehype-external-links'
 import { BASE_CONFIG, USE_MATOMO } from './config/config'
+import onepagerMcp from './shared/mcp/astro'
 
 // ABOUT:
 // We have to fetch settings from `.env`
@@ -40,6 +41,7 @@ export default defineConfig({
   site: process.env.URL ?? BASE_CONFIG.PRODUCTION_URL,
   integrations: [
     ASTRO_OUTPUT_MODE === 'static' ? undefined : keystatic(),
+    ASTRO_OUTPUT_MODE === 'static' ? undefined : onepagerMcp(),
     react(),
     mdx(),
     sitemap(), // We don't exclute inactive pages but rely on the per page `noindex`
