@@ -21,12 +21,13 @@ import onepagerMcp from './shared/mcp/astro'
 // `npm run build:local && npm run serve` overwrites the .env settings to have a local test case for what is on IONOS
 // `npm run build:node && npm run serv:node` overwrites the .env settings to have a local test for what netlify looks like for /keystatic
 import { loadEnv } from 'vite'
-const { ASTRO_OUTPUT_MODE, ASTRO_USE_NETLIFY_ADAPTER, ASTRO_USE_NODE_ADAPTER } = loadEnv(
+const { ASTRO_ENV, ASTRO_OUTPUT_MODE, ASTRO_USE_NETLIFY_ADAPTER, ASTRO_USE_NODE_ADAPTER } = loadEnv(
   process.env.NODE_ENV,
   process.cwd(),
   '',
 )
 console.log('astro.config configuration', {
+  ASTRO_ENV,
   ASTRO_OUTPUT_MODE,
   ASTRO_USE_NETLIFY_ADAPTER,
   ASTRO_USE_NODE_ADAPTER,
@@ -48,9 +49,9 @@ export default defineConfig({
     USE_MATOMO
       ? matomo({
           // Docs https://github.com/felix-berlin/astro-matomo
-          enabled: true, // Always enabled, but sending to a non-existing siteId unles Production
-          siteId: import.meta.env.PROD ? 11 : 999,
-          debug: !import.meta.env.PROD,
+          // Only the live build tracks; staging (Netlify CMS) and dev send nothing
+          enabled: ASTRO_ENV === 'production',
+          siteId: 11,
           host: 'https://s.fixmycity.de/',
           disableCookies: true,
         })
