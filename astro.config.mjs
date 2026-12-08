@@ -51,7 +51,7 @@ export default defineConfig({
           // Docs https://github.com/felix-berlin/astro-matomo
           // Only the live build tracks; staging (Netlify CMS) and dev send nothing
           enabled: ASTRO_ENV === 'production',
-          siteId: 11,
+          siteId: 9,
           host: 'https://s.fixmycity.de/',
           disableCookies: true,
         })
