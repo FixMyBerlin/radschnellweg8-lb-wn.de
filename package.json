@@ -56,7 +56,7 @@
     "astro-heroicons": "^2.1.5-1",
     "astro-matomo": "^1.12.0",
     "clsx": "^2.1.1",
-    "maplibre-gl": "^5.24.0",
+    "maplibre-gl": "^5.24.2",
     "react": "^19.2.8",
     "react-colorful": "^5.8.0",
     "react-dom": "^19.2.8",
@@ -82,5 +82,14 @@
     "prettier-plugin-astro-organize-imports": "^0.4.12",
     "prettier-plugin-organize-imports": "^4.3.0",
     "prettier-plugin-tailwindcss": "^0.6.14"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "sharp": "^0.35.6",
+    "postcss-selector-parser": "^7.2.1",
+    "tar": "^8.0.2",
+    "toml": "^5.0.1",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   }
 }
