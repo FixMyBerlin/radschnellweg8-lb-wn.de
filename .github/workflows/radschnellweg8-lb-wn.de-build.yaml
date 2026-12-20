@@ -28,7 +28,7 @@ jobs:
           submodules: 'recursive'
 
       - name: Install, build, and upload your site output
-        uses: withastro/action@v2
+        uses: withastro/action@v6
         env:
           ASTRO_ENV: production
           ASTRO_OUTPUT_MODE: static
