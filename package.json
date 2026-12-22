@@ -70,7 +70,7 @@
     "@tailwindcss/typography": "^0.5.20",
     "@total-typescript/ts-reset": "^0.6.1",
     "@types/bun": "latest",
-    "@types/node": "^22.20.1",
+    "@types/node": "^22.20.8",
     "@typescript-eslint/parser": "^8.65.0",
     "colors": "^1.4.0",
     "eslint": "^9.39.5",
