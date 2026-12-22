@@ -79,7 +79,7 @@
     "husky": "^9.1.7",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^0.14.1",
-    "prettier-plugin-astro-organize-imports": "^0.4.14",
+    "prettier-plugin-astro-organize-imports": "0.4.12",
     "prettier-plugin-organize-imports": "^4.3.0",
     "prettier-plugin-tailwindcss": "^0.8.1"
   },
@@ -90,6 +90,9 @@
     "tar": "^8.0.2",
     "toml": "^5.0.1",
     "glob": "^14.0.6",
-    "minimatch": "^11.0.8"
+    "minimatch": "^11.0.8",
+    "@napi-rs/wasm-runtime@1.2.7": {
+      "@emnapi/runtime": "2.0.0-beta.3"
+    }
   }
 }

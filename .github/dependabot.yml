@@ -24,6 +24,10 @@ updates:
         update-types: ['version-update:semver-major']
       - dependency-name: '@astrojs/*'
         update-types: ['version-update:semver-major']
+      # 0.4.13+ sorts imports differently and rewrites files in the shared submodule. Keep the
+      # exact pin until rsv-shared is formatted with the newer version.
+      - dependency-name: prettier-plugin-astro-organize-imports
+        versions: ['>0.4.12']
 
   - package-ecosystem: github-actions
     directory: /
