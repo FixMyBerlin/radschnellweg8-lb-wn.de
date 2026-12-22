@@ -31,6 +31,24 @@ updates:
       # 2+ requires ESLint 10, which eslint-plugin-jsx-a11y does not support yet (peer ^9).
       - dependency-name: eslint-plugin-astro
         update-types: ['version-update:semver-major']
+      # eslint-plugin-jsx-a11y does not support ESLint 10 yet (peer ^9).
+      - dependency-name: eslint
+        update-types: ['version-update:semver-major']
+      # v6 needs setWorkerUrl and the map code lives in the shared submodule (FixMyBerlin/rsv-shared).
+      - dependency-name: maplibre-gl
+        update-types: ['version-update:semver-major']
+      # recharts is only used in shared/charts (FixMyBerlin/rsv-shared); a v3 migration has to happen there.
+      - dependency-name: recharts
+        update-types: ['version-update:semver-major']
+      # v1 reformats and fails on files in the shared submodule (FixMyBerlin/rsv-shared); adopt it there first.
+      - dependency-name: prettier-plugin-astro
+        update-types: ['version-update:semver-major']
+      # @astrojs/check accepts typescript ^5 || ^6, so npm ci fails with 7. 6 is untested here.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+      # Keep the Node typings on the runtime line (.nvmrc is lts/*), not on the newest Node major.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: github-actions
     directory: /
