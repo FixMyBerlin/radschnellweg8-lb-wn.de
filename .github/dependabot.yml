@@ -28,6 +28,9 @@ updates:
       # exact pin until rsv-shared is formatted with the newer version.
       - dependency-name: prettier-plugin-astro-organize-imports
         versions: ['>0.4.12']
+      # 2+ requires ESLint 10, which eslint-plugin-jsx-a11y does not support yet (peer ^9).
+      - dependency-name: eslint-plugin-astro
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: github-actions
     directory: /
